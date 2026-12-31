@@ -1,0 +1,73 @@
+
+.education-section {
+  padding: 100px 0;
+  background: #0d0b1a;
+}
+
+.education-card {
+  display: flex;
+  gap: 35px;
+  padding: 35px;
+  background: #19172f;
+  border: 1px solid rgba(167, 139, 250, 0.2);
+  border-radius: 16px;
+  transition: 0.3s ease;
+}
+
+.education-card:hover {
+  border-color: #a78bfa;
+  transform: translateY(-5px);
+}
+
+.education-year {
+  min-width: 125px;
+  height: fit-content;
+  padding: 12px 15px;
+  text-align: center;
+  background: rgba(167, 139, 250, 0.12);
+  color: #c4b5fd;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.education-info h3 {
+  font-size: 24px;
+  margin-bottom: 12px;
+}
+
+.education-info h4 {
+  color: #a78bfa;
+  font-size: 16px;
+  margin-bottom: 12px;
+}
+
+.education-college {
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 18px;
+}
+
+.education-description {
+  color: #aaa6bd;
+  font-size: 14px;
+  line-height: 1.8;
+  max-width: 750px;
+}
+
+@media (max-width: 600px) {
+  .education-card {
+    flex-direction: column;
+    padding: 25px;
+    gap: 22px;
+  }
+
+  .education-year {
+    width: fit-content;
+  }
+
+  .education-info h3 {
+    font-size: 21px;
+  }
+}
