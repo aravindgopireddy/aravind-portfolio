@@ -40,18 +40,26 @@ function App() {
               <a href="#contact" className="secondary-btn">
                 Contact Me
               </a>
+
+              <a
+                href="/assets/Aravind_Gopireddy_Resume.pdf"
+                download="Aravind_Gopireddy_Resume.pdf"
+                className="secondary-btn"
+              >
+                Download Resume
+              </a>
             </div>
 
           </div>
         </section>
 
-       <About />
-       <Skills />
-       <Projects />
-       <Education />
-       <Contact />
-
+        <About />
+        <Skills />
+        <Projects />
+        <Education />
+        <Contact />
       </main>
+
       <Footer />
     </>
   );
