@@ -1,5 +1,7 @@
 # Aravind Gopireddy — Developer Portfolio
 
+🌐 **Live Portfolio:** [View My Portfolio](https://aravind-portfolio-lovat.vercel.app/)
+
 A personal portfolio showcasing my technical skills, projects, education, and journey in software development.
 
 ## About Me
